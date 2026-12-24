@@ -1,0 +1,42 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/composition-patterns"
+  spec.version = "0.1.0"
+  spec.summary = "Vercel composition-patterns skill packaged for pray"
+  spec.description = "Composition patterns for building flexible, maintainable React components. Avoid"
+  spec.authors = ["Vercel", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "MIT"
+  spec.homepage = "https://github.com/Prayfile/vercel-agent-prayers"
+  spec.source_code_uri = "https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/composition-patterns/README.md",
+    "skills/composition-patterns/REFERENCE.md",
+    "skills/composition-patterns/SKILL.md",
+    "skills/composition-patterns/metadata.json",
+    "skills/composition-patterns/rules/_sections.md",
+    "skills/composition-patterns/rules/_template.md",
+    "skills/composition-patterns/rules/architecture-avoid-boolean-props.md",
+    "skills/composition-patterns/rules/architecture-compound-components.md",
+    "skills/composition-patterns/rules/patterns-children-over-render-props.md",
+    "skills/composition-patterns/rules/patterns-explicit-variants.md",
+    "skills/composition-patterns/rules/react19-no-forwardref.md",
+    "skills/composition-patterns/rules/state-context-interface.md",
+    "skills/composition-patterns/rules/state-decouple-implementation.md",
+    "skills/composition-patterns/rules/state-lift-state.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing trigger and constraints for composition-patterns"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/composition-patterns",
+      summary: "Composition patterns for building flexible, maintainable React components. Avoid"
+    }
+  }
+end

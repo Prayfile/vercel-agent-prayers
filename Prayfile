@@ -1,0 +1,21 @@
+prayfile "1"
+
+source "local", path: "prayers"
+
+compose "AGENTS.md" do
+  pray ".agents/project.md"
+  pray "prayfile/getting-started", path: "prayers/getting-started", export: "guidance"
+  pray "prayfile/overview", path: "prayers/overview", export: "guidance"
+end
+
+tree ".agents/skills" do
+  pray "prayfile/composition-patterns", path: "prayers/composition-patterns", export: "skill"
+  pray "prayfile/deploy-to-vercel", path: "prayers/deploy-to-vercel", export: "skill"
+  pray "prayfile/react-best-practices", path: "prayers/react-best-practices", export: "skill"
+  pray "prayfile/react-native-skills", path: "prayers/react-native-skills", export: "skill"
+  pray "prayfile/react-view-transitions", path: "prayers/react-view-transitions", export: "skill"
+  pray "prayfile/vercel-cli-with-tokens", path: "prayers/vercel-cli-with-tokens", export: "skill"
+  pray "prayfile/vercel-optimize", path: "prayers/vercel-optimize", export: "skill"
+  pray "prayfile/web-design-guidelines", path: "prayers/web-design-guidelines", export: "skill"
+  pray "prayfile/writing-guidelines", path: "prayers/writing-guidelines", export: "skill"
+end

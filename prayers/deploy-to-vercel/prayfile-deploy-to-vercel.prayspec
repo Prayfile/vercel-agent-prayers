@@ -1,0 +1,29 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/deploy-to-vercel"
+  spec.version = "0.1.0"
+  spec.summary = "Vercel deploy-to-vercel skill packaged for pray"
+  spec.description = "Deploy any project to Vercel. **Always deploy as preview** (not production) unless the user explicitly asks for production."
+  spec.authors = ["Vercel", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "MIT"
+  spec.homepage = "https://github.com/Prayfile/vercel-agent-prayers"
+  spec.source_code_uri = "https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/deploy-to-vercel/SKILL.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing trigger and constraints for deploy-to-vercel"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/deploy-to-vercel",
+      summary: "Deploy any project to Vercel. **Always deploy as preview** (not production) unless the user explicitly asks for production."
+    }
+  }
+end

@@ -1,0 +1,30 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/web-design-guidelines"
+  spec.version = "0.1.0"
+  spec.summary = "Vercel web-design-guidelines skill packaged for pray"
+  spec.description = "Review files for compliance with Web Interface Guidelines."
+  spec.authors = ["Vercel", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "MIT"
+  spec.homepage = "https://github.com/Prayfile/vercel-agent-prayers"
+  spec.source_code_uri = "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/web-design-guidelines/SKILL.md",
+    "skills/web-design-guidelines/references/command.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing trigger and constraints for web-design-guidelines"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/web-design-guidelines",
+      summary: "Review files for compliance with Web Interface Guidelines."
+    }
+  }
+end

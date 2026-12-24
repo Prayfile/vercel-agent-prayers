@@ -1,5 +1,5 @@
-.DS_Store
-.vercel
-.env*.local
-dist
-node_modules
+.pray/
+.agents/
+Prayfile.lock
+AGENTS.md
+*.praypkg

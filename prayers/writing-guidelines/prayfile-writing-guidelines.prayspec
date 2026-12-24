@@ -1,0 +1,29 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/writing-guidelines"
+  spec.version = "0.1.0"
+  spec.summary = "Vercel writing-guidelines skill packaged for pray"
+  spec.description = "Review files for compliance with Writing Guidelines."
+  spec.authors = ["Vercel", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "MIT"
+  spec.homepage = "https://github.com/Prayfile/vercel-agent-prayers"
+  spec.source_code_uri = "https://github.com/vercel-labs/agent-skills/tree/main/skills/writing-guidelines"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/writing-guidelines/SKILL.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing trigger and constraints for writing-guidelines"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/writing-guidelines",
+      summary: "Review files for compliance with Writing Guidelines."
+    }
+  }
+end

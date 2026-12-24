@@ -1,0 +1,70 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/react-native-skills"
+  spec.version = "0.1.0"
+  spec.summary = "Vercel react-native-skills skill packaged for pray"
+  spec.description = "Comprehensive best practices for React Native and Expo applications. Contains"
+  spec.authors = ["Vercel", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "MIT"
+  spec.homepage = "https://github.com/Prayfile/vercel-agent-prayers"
+  spec.source_code_uri = "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-native-skills"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/react-native-skills/README.md",
+    "skills/react-native-skills/REFERENCE.md",
+    "skills/react-native-skills/SKILL.md",
+    "skills/react-native-skills/metadata.json",
+    "skills/react-native-skills/rules/_sections.md",
+    "skills/react-native-skills/rules/_template.md",
+    "skills/react-native-skills/rules/animation-derived-value.md",
+    "skills/react-native-skills/rules/animation-gesture-detector-press.md",
+    "skills/react-native-skills/rules/animation-gpu-properties.md",
+    "skills/react-native-skills/rules/design-system-compound-components.md",
+    "skills/react-native-skills/rules/fonts-config-plugin.md",
+    "skills/react-native-skills/rules/imports-design-system-folder.md",
+    "skills/react-native-skills/rules/js-hoist-intl.md",
+    "skills/react-native-skills/rules/list-performance-callbacks.md",
+    "skills/react-native-skills/rules/list-performance-function-references.md",
+    "skills/react-native-skills/rules/list-performance-images.md",
+    "skills/react-native-skills/rules/list-performance-inline-objects.md",
+    "skills/react-native-skills/rules/list-performance-item-expensive.md",
+    "skills/react-native-skills/rules/list-performance-item-memo.md",
+    "skills/react-native-skills/rules/list-performance-item-types.md",
+    "skills/react-native-skills/rules/list-performance-virtualize.md",
+    "skills/react-native-skills/rules/monorepo-native-deps-in-app.md",
+    "skills/react-native-skills/rules/monorepo-single-dependency-versions.md",
+    "skills/react-native-skills/rules/navigation-native-navigators.md",
+    "skills/react-native-skills/rules/react-compiler-destructure-functions.md",
+    "skills/react-native-skills/rules/react-compiler-reanimated-shared-values.md",
+    "skills/react-native-skills/rules/react-state-dispatcher.md",
+    "skills/react-native-skills/rules/react-state-fallback.md",
+    "skills/react-native-skills/rules/react-state-minimize.md",
+    "skills/react-native-skills/rules/rendering-no-falsy-and.md",
+    "skills/react-native-skills/rules/rendering-text-in-text-component.md",
+    "skills/react-native-skills/rules/scroll-position-no-state.md",
+    "skills/react-native-skills/rules/state-ground-truth.md",
+    "skills/react-native-skills/rules/ui-expo-image.md",
+    "skills/react-native-skills/rules/ui-image-gallery.md",
+    "skills/react-native-skills/rules/ui-measure-views.md",
+    "skills/react-native-skills/rules/ui-menus.md",
+    "skills/react-native-skills/rules/ui-native-modals.md",
+    "skills/react-native-skills/rules/ui-pressable.md",
+    "skills/react-native-skills/rules/ui-safe-area-scroll.md",
+    "skills/react-native-skills/rules/ui-scrollview-content-inset.md",
+    "skills/react-native-skills/rules/ui-styling.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing trigger and constraints for react-native-skills"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/react-native-skills",
+      summary: "Comprehensive best practices for React Native and Expo applications. Contains"
+    }
+  }
+end

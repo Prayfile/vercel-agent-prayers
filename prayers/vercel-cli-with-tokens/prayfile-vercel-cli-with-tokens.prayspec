@@ -1,0 +1,29 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/vercel-cli-with-tokens"
+  spec.version = "0.1.0"
+  spec.summary = "Vercel vercel-cli-with-tokens skill packaged for pray"
+  spec.description = "Deploy and manage projects on Vercel using the CLI with token-based authentication, without relying on `vercel login`."
+  spec.authors = ["Vercel", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "MIT"
+  spec.homepage = "https://github.com/Prayfile/vercel-agent-prayers"
+  spec.source_code_uri = "https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-cli-with-tokens"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/vercel-cli-with-tokens/SKILL.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing trigger and constraints for vercel-cli-with-tokens"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/vercel-cli-with-tokens",
+      summary: "Deploy and manage projects on Vercel using the CLI with token-based authentication, without relying on `vercel login`."
+    }
+  }
+end
