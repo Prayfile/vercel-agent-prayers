@@ -1,5 +1,5 @@
 Package::Specification.new do |spec|
-  spec.name = "prayfile/vercel-cli-with-tokens"
+  spec.name = "vercel/vercel-cli-with-tokens"
   spec.version = "0.1.0"
   spec.summary = "Vercel vercel-cli-with-tokens skill packaged for pray"
   spec.description = "Deploy and manage projects on Vercel using the CLI with token-based authentication, without relying on `vercel login`."

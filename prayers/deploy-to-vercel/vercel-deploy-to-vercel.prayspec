@@ -1,5 +1,5 @@
 Package::Specification.new do |spec|
-  spec.name = "prayfile/deploy-to-vercel"
+  spec.name = "vercel/deploy-to-vercel"
   spec.version = "0.1.0"
   spec.summary = "Vercel deploy-to-vercel skill packaged for pray"
   spec.description = "Deploy any project to Vercel. **Always deploy as preview** (not production) unless the user explicitly asks for production."

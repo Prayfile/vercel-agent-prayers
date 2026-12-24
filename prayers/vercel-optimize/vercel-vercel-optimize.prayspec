@@ -1,5 +1,5 @@
 Package::Specification.new do |spec|
-  spec.name = "prayfile/vercel-optimize"
+  spec.name = "vercel/vercel-optimize"
   spec.version = "0.1.0"
   spec.summary = "Vercel vercel-optimize skill packaged for pray"
   spec.description = "Run an observability-first Vercel optimization audit. Do not inspect source files until `signals.json` exists and a deterministic gate points to a route, file, or project setting."

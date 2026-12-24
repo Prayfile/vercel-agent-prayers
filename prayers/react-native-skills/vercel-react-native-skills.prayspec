@@ -1,5 +1,5 @@
 Package::Specification.new do |spec|
-  spec.name = "prayfile/react-native-skills"
+  spec.name = "vercel/react-native-skills"
   spec.version = "0.1.0"
   spec.summary = "Vercel react-native-skills skill packaged for pray"
   spec.description = "Comprehensive best practices for React Native and Expo applications. Contains"

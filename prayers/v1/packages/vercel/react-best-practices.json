@@ -1,0 +1,65 @@
+{
+  "name": "vercel/react-best-practices",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/vercel/react-best-practices/0.1.0/vercel-react-best-practices-0.1.0.praypkg",
+      "artifact_hash": "sha256:2b4893592b900687b42dd720fdd16f7cc0f1e147762841f7fcec7e99f67c6701",
+      "tree_hash": "sha256:636bd4b33ab40fdbfedfdbc449ad2f1d5fd39278903cc045ba935c0e73f3547b",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:6d1ca4055b1f6d8e259fe16f17d157c5a86506498eab3470b3912e85453ce801",
+      "derived_metadata": {
+        "summary": "Vercel react-best-practices skill packaged for pray — Comprehensive performance optimization guide for React and Next.js applications, maintained by Vercel. Contains 70 rules",
+        "topics": [
+          "rule",
+          "react",
+          "rules",
+          "section",
+          "pnpm"
+        ],
+        "categories": [
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              31,
+              17,
+              31,
+              47,
+              25,
+              33,
+              30,
+              37,
+              10,
+              29,
+              32,
+              11,
+              50,
+              35,
+              44,
+              50
+            ]
+          }
+        ],
+        "file_count": 78,
+        "character_count": 231004,
+        "token_count": 512
+      }
+    }
+  ]
+}

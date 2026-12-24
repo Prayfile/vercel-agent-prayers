@@ -1,0 +1,62 @@
+{
+  "name": "vercel/writing-guidelines",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/vercel/writing-guidelines/0.1.0/vercel-writing-guidelines-0.1.0.praypkg",
+      "artifact_hash": "sha256:4645b751b159f3926dcd4531731315dda901cb606a02331adae9e20f09f2827b",
+      "tree_hash": "sha256:00ad78c2e374f0b5f5144e3aa5f46392b4bde62557a33783fd01f0e078ba7dec",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:15b0c9d82fedd8c8e1ff817720103ded54bda7894b88e044668702a9ceec7d7e",
+      "derived_metadata": {
+        "summary": "Vercel writing-guidelines skill packaged for pray — Review files for compliance with Writing Guidelines.",
+        "topics": [
+          "guidelines",
+          "writing",
+          "files",
+          "review",
+          "skill"
+        ],
+        "categories": [
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              11,
+              4,
+              4,
+              8,
+              5,
+              26,
+              8,
+              9,
+              6,
+              21,
+              5,
+              5,
+              15,
+              16,
+              22,
+              5
+            ]
+          }
+        ],
+        "file_count": 3,
+        "character_count": 1677,
+        "token_count": 170
+      }
+    }
+  ]
+}

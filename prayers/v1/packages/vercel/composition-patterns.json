@@ -1,0 +1,65 @@
+{
+  "name": "vercel/composition-patterns",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/vercel/composition-patterns/0.1.0/vercel-composition-patterns-0.1.0.praypkg",
+      "artifact_hash": "sha256:c4040133111a41b395f40d627be26c44b32fe2954d8a3fd16d88640c95616ec0",
+      "tree_hash": "sha256:814b09ae8525275038b28231311563279400257f2bd984481123eb396ef1ef1f",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:faa1bffa179199f01f1d2dcd7d8d341ced6481397dfd4e1a0eee74bcf84097fb",
+      "derived_metadata": {
+        "summary": "Vercel composition-patterns skill packaged for pray — Composition patterns for building flexible, maintainable React components. Avoid",
+        "topics": [
+          "patterns",
+          "state",
+          "composition",
+          "components",
+          "composer"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              29,
+              13,
+              58,
+              39,
+              21,
+              41,
+              14,
+              27,
+              30,
+              29,
+              40,
+              54,
+              40,
+              14,
+              27,
+              36
+            ]
+          }
+        ],
+        "file_count": 16,
+        "character_count": 50806,
+        "token_count": 512
+      }
+    }
+  ]
+}

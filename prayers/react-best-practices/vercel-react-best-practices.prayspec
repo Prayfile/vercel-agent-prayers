@@ -1,5 +1,5 @@
 Package::Specification.new do |spec|
-  spec.name = "prayfile/react-best-practices"
+  spec.name = "vercel/react-best-practices"
   spec.version = "0.1.0"
   spec.summary = "Vercel react-best-practices skill packaged for pray"
   spec.description = "Comprehensive performance optimization guide for React and Next.js applications, maintained by Vercel. Contains 70 rules across 8 categories, prioritized by impact to guide automated refactoring and code generation."

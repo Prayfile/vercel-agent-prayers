@@ -1,0 +1,16 @@
+{
+  "spec": "prayfile-distribution-1",
+  "packages": [
+    "vercel/composition-patterns",
+    "vercel/deploy-to-vercel",
+    "vercel/getting-started",
+    "vercel/overview",
+    "vercel/react-best-practices",
+    "vercel/react-native-skills",
+    "vercel/react-view-transitions",
+    "vercel/vercel-cli-with-tokens",
+    "vercel/vercel-optimize",
+    "vercel/web-design-guidelines",
+    "vercel/writing-guidelines"
+  ]
+}

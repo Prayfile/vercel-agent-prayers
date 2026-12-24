@@ -1,5 +1,5 @@
 Package::Specification.new do |spec|
-  spec.name = "prayfile/overview"
+  spec.name = "vercel/overview"
   spec.version = "0.1.0"
   spec.summary = "Catalog of packages in this repository"
   spec.description = "Lists packages published by this repository."

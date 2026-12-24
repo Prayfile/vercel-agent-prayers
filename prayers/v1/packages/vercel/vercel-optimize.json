@@ -1,0 +1,71 @@
+{
+  "name": "vercel/vercel-optimize",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/vercel/vercel-optimize/0.1.0/vercel-vercel-optimize-0.1.0.praypkg",
+      "artifact_hash": "sha256:d0353988018a8d7e34b837b124c082c439c0193d83ce2a52c56f243fad0bd4e4",
+      "tree_hash": "sha256:e1e357a1a61152328fb03f64757a743955379d71dcf0933ebff75e4ac2ccef33",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:f5d19f4335fd29ed115bf1afc9a36b0f2f6f599032f970f314be03fadcfaa60d",
+      "derived_metadata": {
+        "summary": "Vercel vercel-optimize skill packaged for pray — Run an observability-first Vercel optimization audit. Do not inspect source files until `signals.json` exists and a dete",
+        "topics": [
+          "vercel",
+          "optimize",
+          "test",
+          "skills",
+          "skill"
+        ],
+        "categories": [
+          "automation",
+          "documentation",
+          "security",
+          "testing"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "improves validation",
+          "surfaces trust-sensitive behavior",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              32,
+              35,
+              47,
+              13,
+              63,
+              10,
+              32,
+              33,
+              19,
+              24,
+              24,
+              21,
+              35,
+              65,
+              24,
+              35
+            ]
+          }
+        ],
+        "file_count": 158,
+        "character_count": 826702,
+        "token_count": 512
+      }
+    }
+  ]
+}

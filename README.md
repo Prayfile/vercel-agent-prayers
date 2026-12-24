@@ -21,27 +21,27 @@ Use pray 1.33.0 or newer.
 ```prayfile
 prayfile "1"
 
-source "vercel", git: "https://github.com/Prayfile/vercel-agent-prayers.git", path: "prayers"
+source "vercel", git: "https://github.com/Prayfile/vercel-agent-prayers.git", distribution: "prayers"
 
 compose "AGENTS.md" do
   pray ".agents/project.md"
-  pray "prayfile/getting-started", "~> 0.1", export: "guidance"
-  pray "prayfile/overview", "~> 0.1", export: "guidance"
-  pray "prayfile/composition-patterns", "~> 0.1", export: "guidance"
-  pray "prayfile/deploy-to-vercel", "~> 0.1", export: "guidance"
-  pray "prayfile/react-best-practices", "~> 0.1", export: "guidance"
+  pray "vercel/getting-started", "~> 0.1", export: "guidance"
+  pray "vercel/overview", "~> 0.1", export: "guidance"
+  pray "vercel/composition-patterns", "~> 0.1", export: "guidance"
+  pray "vercel/deploy-to-vercel", "~> 0.1", export: "guidance"
+  pray "vercel/react-best-practices", "~> 0.1", export: "guidance"
 end
 
 tree ".agents/skills" do
-  pray "prayfile/composition-patterns", "~> 0.1", export: "skill"
-  pray "prayfile/deploy-to-vercel", "~> 0.1", export: "skill"
-  pray "prayfile/react-best-practices", "~> 0.1", export: "skill"
-  pray "prayfile/react-native-skills", "~> 0.1", export: "skill"
-  pray "prayfile/react-view-transitions", "~> 0.1", export: "skill"
-  pray "prayfile/vercel-cli-with-tokens", "~> 0.1", export: "skill"
-  pray "prayfile/vercel-optimize", "~> 0.1", export: "skill"
-  pray "prayfile/web-design-guidelines", "~> 0.1", export: "skill"
-  pray "prayfile/writing-guidelines", "~> 0.1", export: "skill"
+  pray "vercel/composition-patterns", "~> 0.1", export: "skill"
+  pray "vercel/deploy-to-vercel", "~> 0.1", export: "skill"
+  pray "vercel/react-best-practices", "~> 0.1", export: "skill"
+  pray "vercel/react-native-skills", "~> 0.1", export: "skill"
+  pray "vercel/react-view-transitions", "~> 0.1", export: "skill"
+  pray "vercel/vercel-cli-with-tokens", "~> 0.1", export: "skill"
+  pray "vercel/vercel-optimize", "~> 0.1", export: "skill"
+  pray "vercel/web-design-guidelines", "~> 0.1", export: "skill"
+  pray "vercel/writing-guidelines", "~> 0.1", export: "skill"
 end
 ```
 
@@ -50,25 +50,27 @@ end
 ```prayfile
 prayfile "1"
 
+source "vercel", path: "../vercel-agent-prayers/prayers"
+
 compose "AGENTS.md" do
   pray ".agents/project.md"
-  pray "prayfile/getting-started", path: "../vercel-agent-prayers/prayers/getting-started", export: "guidance"
-  pray "prayfile/overview", path: "../vercel-agent-prayers/prayers/overview", export: "guidance"
-  pray "prayfile/composition-patterns", path: "../vercel-agent-prayers/prayers/composition-patterns", export: "guidance"
-  pray "prayfile/deploy-to-vercel", path: "../vercel-agent-prayers/prayers/deploy-to-vercel", export: "guidance"
-  pray "prayfile/react-best-practices", path: "../vercel-agent-prayers/prayers/react-best-practices", export: "guidance"
+  pray "vercel/getting-started", "~> 0.1", export: "guidance"
+  pray "vercel/overview", "~> 0.1", export: "guidance"
+  pray "vercel/composition-patterns", "~> 0.1", export: "guidance"
+  pray "vercel/deploy-to-vercel", "~> 0.1", export: "guidance"
+  pray "vercel/react-best-practices", "~> 0.1", export: "guidance"
 end
 
 tree ".agents/skills" do
-  pray "prayfile/composition-patterns", path: "../vercel-agent-prayers/prayers/composition-patterns", export: "skill"
-  pray "prayfile/deploy-to-vercel", path: "../vercel-agent-prayers/prayers/deploy-to-vercel", export: "skill"
-  pray "prayfile/react-best-practices", path: "../vercel-agent-prayers/prayers/react-best-practices", export: "skill"
-  pray "prayfile/react-native-skills", path: "../vercel-agent-prayers/prayers/react-native-skills", export: "skill"
-  pray "prayfile/react-view-transitions", path: "../vercel-agent-prayers/prayers/react-view-transitions", export: "skill"
-  pray "prayfile/vercel-cli-with-tokens", path: "../vercel-agent-prayers/prayers/vercel-cli-with-tokens", export: "skill"
-  pray "prayfile/vercel-optimize", path: "../vercel-agent-prayers/prayers/vercel-optimize", export: "skill"
-  pray "prayfile/web-design-guidelines", path: "../vercel-agent-prayers/prayers/web-design-guidelines", export: "skill"
-  pray "prayfile/writing-guidelines", path: "../vercel-agent-prayers/prayers/writing-guidelines", export: "skill"
+  pray "vercel/composition-patterns", "~> 0.1", export: "skill"
+  pray "vercel/deploy-to-vercel", "~> 0.1", export: "skill"
+  pray "vercel/react-best-practices", "~> 0.1", export: "skill"
+  pray "vercel/react-native-skills", "~> 0.1", export: "skill"
+  pray "vercel/react-view-transitions", "~> 0.1", export: "skill"
+  pray "vercel/vercel-cli-with-tokens", "~> 0.1", export: "skill"
+  pray "vercel/vercel-optimize", "~> 0.1", export: "skill"
+  pray "vercel/web-design-guidelines", "~> 0.1", export: "skill"
+  pray "vercel/writing-guidelines", "~> 0.1", export: "skill"
 end
 ```
 
@@ -81,15 +83,15 @@ pray verify
 
 ## Package catalog
 
-- `prayfile/composition-patterns` - Vercel composition-patterns skill packaged for pray
-- `prayfile/deploy-to-vercel` - Vercel deploy-to-vercel skill packaged for pray
-- `prayfile/react-best-practices` - Vercel react-best-practices skill packaged for pray
-- `prayfile/react-native-skills` - Vercel react-native-skills skill packaged for pray
-- `prayfile/react-view-transitions` - Vercel react-view-transitions skill packaged for pray
-- `prayfile/vercel-cli-with-tokens` - Vercel vercel-cli-with-tokens skill packaged for pray
-- `prayfile/vercel-optimize` - Vercel vercel-optimize skill packaged for pray
-- `prayfile/web-design-guidelines` - Vercel web-design-guidelines skill packaged for pray
-- `prayfile/writing-guidelines` - Vercel writing-guidelines skill packaged for pray
+- `vercel/composition-patterns` - Vercel composition-patterns skill: Composition patterns for building flexible, maintainable React components. Avoid
+- `vercel/deploy-to-vercel` - Vercel deploy-to-vercel skill: Deploy any project to Vercel. **Always deploy as preview** (not production) unless the user explicitly asks for producti
+- `vercel/react-best-practices` - Vercel react-best-practices skill: Comprehensive performance optimization guide for React and Next.js applications, maintained by Vercel. Contains 70 rules
+- `vercel/react-native-skills` - Vercel react-native-skills skill: Comprehensive best practices for React Native and Expo applications. Contains
+- `vercel/react-view-transitions` - Vercel react-view-transitions skill: Animate between UI states using the browser's native `document.startViewTransition`. Declare *what* with `<ViewTransitio
+- `vercel/vercel-cli-with-tokens` - Vercel vercel-cli-with-tokens skill: Deploy and manage projects on Vercel using the CLI with token-based authentication, without relying on `vercel login`.
+- `vercel/vercel-optimize` - Vercel vercel-optimize skill: Run an observability-first Vercel optimization audit. Do not inspect source files until `signals.json` exists and a dete
+- `vercel/web-design-guidelines` - Vercel web-design-guidelines skill: Review files for compliance with Web Interface Guidelines.
+- `vercel/writing-guidelines` - Vercel writing-guidelines skill: Review files for compliance with Writing Guidelines.
 
 ## Develop this repository
 
@@ -99,4 +101,4 @@ pray verify
 pray package
 ```
 
-Source prayers live under `prayers/<name>/`. Git install reads that path source. This repository does not publish a `prayers/v1/` catalog yet.
+Source prayers live under `prayers/<name>/`. Git install reads the published `prayers/v1/` catalog.

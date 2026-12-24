@@ -1,5 +1,5 @@
 Package::Specification.new do |spec|
-  spec.name = "prayfile/web-design-guidelines"
+  spec.name = "vercel/web-design-guidelines"
   spec.version = "0.1.0"
   spec.summary = "Vercel web-design-guidelines skill packaged for pray"
   spec.description = "Review files for compliance with Web Interface Guidelines."

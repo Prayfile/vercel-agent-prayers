@@ -1,0 +1,61 @@
+{
+  "name": "vercel/overview",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/vercel/overview/0.1.0/vercel-overview-0.1.0.praypkg",
+      "artifact_hash": "sha256:869a97c43f64f735c9f84dd2e26a561aa41f38e49f26d3e07dada9c884452f62",
+      "tree_hash": "sha256:7f8a1c273d0c212fe18ee9711fd525acfc5776d585230997dd3f2e2aedc271e6",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:22ee1a73e4f777879f7d2edb61bcf1cdc84f783b0ebe218a026b5845880a729d",
+      "derived_metadata": {
+        "summary": "Catalog of packages in this repository — Lists packages published by this repository.",
+        "topics": [
+          "vercel",
+          "skill",
+          "packaged",
+          "pray",
+          "react"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              1,
+              3,
+              4,
+              12,
+              4,
+              11,
+              0,
+              11,
+              1,
+              2,
+              0,
+              4,
+              19,
+              27,
+              6,
+              3
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 967,
+        "token_count": 108
+      }
+    }
+  ]
+}

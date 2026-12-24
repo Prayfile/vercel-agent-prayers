@@ -1,4 +1,4 @@
-# prayfile/web-design-guidelines
+# vercel/web-design-guidelines
 
 Vercel web-design-guidelines skill: Review files for compliance with Web Interface Guidelines.
 

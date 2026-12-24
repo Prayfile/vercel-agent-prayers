@@ -1,5 +1,5 @@
 Package::Specification.new do |spec|
-  spec.name = "prayfile/getting-started"
+  spec.name = "vercel/getting-started"
   spec.version = "0.1.0"
   spec.summary = "Install pray and consume this catalog from a Prayfile"
   spec.description = "Consumer install notes for this pray catalog."

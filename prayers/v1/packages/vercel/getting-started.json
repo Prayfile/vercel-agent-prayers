@@ -1,0 +1,61 @@
+{
+  "name": "vercel/getting-started",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/vercel/getting-started/0.1.0/vercel-getting-started-0.1.0.praypkg",
+      "artifact_hash": "sha256:6ec6fb5d2b1c03feef8201a085b6fe256b8c1ab9e0911d8fcbcf8f00f31d8a93",
+      "tree_hash": "sha256:683fc376647e2ddd89fbfcd38648732f68e6786f6e812d366e7b506a42152a41",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:01a74fb3ed328f6fb0ca525d2e39086cda140659f0f3b5b634f0a050a7c6d76f",
+      "derived_metadata": {
+        "summary": "Install pray and consume this catalog from a Prayfile — Consumer install notes for this pray catalog.",
+        "topics": [
+          "pray",
+          "catalog",
+          "install",
+          "agents",
+          "prayfile"
+        ],
+        "categories": [
+          "automation"
+        ],
+        "possible_effects": [
+          "reduces manual steps"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              3,
+              3,
+              2,
+              3,
+              8,
+              5,
+              2,
+              2,
+              1,
+              1,
+              1,
+              2,
+              10,
+              3,
+              4,
+              0
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 481,
+        "token_count": 50
+      }
+    }
+  ]
+}
