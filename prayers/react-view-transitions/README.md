@@ -5,3 +5,5 @@ Vercel react-view-transitions skill: Animate between UI states using the browser
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

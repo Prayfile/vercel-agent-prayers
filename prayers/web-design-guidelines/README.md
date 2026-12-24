@@ -5,3 +5,5 @@ Vercel web-design-guidelines skill: Review files for compliance with Web Interfa
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

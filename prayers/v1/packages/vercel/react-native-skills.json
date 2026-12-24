@@ -60,6 +60,66 @@
         "character_count": 159348,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/vercel/react-native-skills/0.1.1/vercel-react-native-skills-0.1.1.praypkg",
+      "artifact_hash": "sha256:b7ad72dbfa219ca06087661cb754b7e695fca302b52d2765da220b58638e35fd",
+      "tree_hash": "sha256:1c5dc1fe601f292c8e9852afdcdf1fe75fa1cca0869a692af2ab5706362ac667",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129275,
+      "signature": "sha256:5963434eb79aa6597db61aa358e7c5d6b5234025d1246d77b3ef9fd7a378a16f",
+      "derived_metadata": {
+        "summary": "Vercel react-native-skills skill packaged for pray — Comprehensive best practices for React Native and Expo applications. Contains",
+        "topics": [
+          "native",
+          "react",
+          "list",
+          "performance",
+          "state"
+        ],
+        "categories": [
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              23,
+              27,
+              31,
+              40,
+              25,
+              31,
+              19,
+              46,
+              18,
+              37,
+              36,
+              30,
+              43,
+              43,
+              40,
+              23
+            ]
+          }
+        ],
+        "file_count": 45,
+        "character_count": 160612,
+        "token_count": 512
+      }
     }
   ]
 }

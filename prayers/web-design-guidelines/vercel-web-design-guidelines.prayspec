@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "vercel/web-design-guidelines"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.summary = "Vercel web-design-guidelines skill packaged for pray"
   spec.description = "Review files for compliance with Web Interface Guidelines."
   spec.authors = ["Vercel", "Prayfile"]
@@ -10,6 +10,7 @@ Package::Specification.new do |spec|
   spec.source_code_uri = "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines"
   spec.prayfile_version = ">= 1.27"
   spec.files = [
+    "LICENSE",
     "README.md",
     "exports/guidance.md",
     "skills/web-design-guidelines/SKILL.md",

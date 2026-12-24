@@ -62,6 +62,68 @@
         "character_count": 10563,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/vercel/web-design-guidelines/0.1.1/vercel-web-design-guidelines-0.1.1.praypkg",
+      "artifact_hash": "sha256:15d389220f345b99bafc9a91e531bf90dec7242ed99d7734a5aedefd2162ad8b",
+      "tree_hash": "sha256:2ec7d214bf0c396f39c165eacc6c0cc4f157a508486629d82e4645d21c15eab6",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129275,
+      "signature": "sha256:fc8617eacf1220c0ad7d255838a92771cf3835509893b256790fa173f3dd7758",
+      "derived_metadata": {
+        "summary": "Vercel web-design-guidelines skill packaged for pray — Review files for compliance with Web Interface Guidelines.",
+        "topics": [
+          "guidelines",
+          "files",
+          "review",
+          "command",
+          "interface"
+        ],
+        "categories": [
+          "documentation",
+          "security"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "surfaces trust-sensitive behavior"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              26,
+              29,
+              34,
+              24,
+              25,
+              72,
+              29,
+              48,
+              21,
+              41,
+              17,
+              16,
+              30,
+              50,
+              33,
+              17
+            ]
+          }
+        ],
+        "file_count": 5,
+        "character_count": 11827,
+        "token_count": 512
+      }
     }
   ]
 }

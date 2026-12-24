@@ -60,6 +60,66 @@
         "character_count": 10256,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/vercel/deploy-to-vercel/0.1.1/vercel-deploy-to-vercel-0.1.1.praypkg",
+      "artifact_hash": "sha256:68c37483ab930bcec76fe981fafcfe8758ac2ed428c27266a819af5220df6764",
+      "tree_hash": "sha256:423d93c38dc341169c07eebd733626492f4d0563dc73d6f08055734a8f636303",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129275,
+      "signature": "sha256:076d938eee8a1707867cfcbcfa5d5a9878b81a0ee2c5bad3b586ac19b5eb96f1",
+      "derived_metadata": {
+        "summary": "Vercel deploy-to-vercel skill packaged for pray — Deploy any project to Vercel. **Always deploy as preview** (not production) unless the user explicitly asks for producti",
+        "topics": [
+          "vercel",
+          "deploy",
+          "project",
+          "linked",
+          "user"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may affect downstream package distribution"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              27,
+              29,
+              42,
+              25,
+              53,
+              29,
+              19,
+              48,
+              14,
+              25,
+              29,
+              34,
+              26,
+              76,
+              21,
+              15
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 11520,
+        "token_count": 512
+      }
     }
   ]
 }

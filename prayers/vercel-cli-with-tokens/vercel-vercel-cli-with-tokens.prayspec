@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "vercel/vercel-cli-with-tokens"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.summary = "Vercel vercel-cli-with-tokens skill packaged for pray"
   spec.description = "Deploy and manage projects on Vercel using the CLI with token-based authentication, without relying on `vercel login`."
   spec.authors = ["Vercel", "Prayfile"]
@@ -10,6 +10,7 @@ Package::Specification.new do |spec|
   spec.source_code_uri = "https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-cli-with-tokens"
   spec.prayfile_version = ">= 1.27"
   spec.files = [
+    "LICENSE",
     "README.md",
     "exports/guidance.md",
     "skills/vercel-cli-with-tokens/SKILL.md"

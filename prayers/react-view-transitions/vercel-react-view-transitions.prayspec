@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "vercel/react-view-transitions"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.summary = "Vercel react-view-transitions skill packaged for pray"
   spec.description = "Animate between UI states using the browser's native `document.startViewTransition`. Declare *what* with `<ViewTransition>`, trigger *when* with `startTransition` / `useDeferredValue` / `Suspense`, control *how* with CSS classes. Unsupported browsers skip animations gracefully."
   spec.authors = ["Vercel", "Prayfile"]
@@ -10,6 +10,7 @@ Package::Specification.new do |spec|
   spec.source_code_uri = "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-view-transitions"
   spec.prayfile_version = ">= 1.27"
   spec.files = [
+    "LICENSE",
     "README.md",
     "exports/guidance.md",
     "skills/react-view-transitions/README.md",

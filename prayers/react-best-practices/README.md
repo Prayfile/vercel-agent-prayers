@@ -5,3 +5,5 @@ Vercel react-best-practices skill: Comprehensive performance optimization guide 
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

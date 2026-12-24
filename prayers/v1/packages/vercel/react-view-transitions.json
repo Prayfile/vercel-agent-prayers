@@ -62,6 +62,68 @@
         "character_count": 122172,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/vercel/react-view-transitions/0.1.1/vercel-react-view-transitions-0.1.1.praypkg",
+      "artifact_hash": "sha256:8172061c748f6324068a6cd5da502996534a0844dbd6395bca7c6f6e8a55fc8c",
+      "tree_hash": "sha256:e3f6818e1c5d1ffcdc582d6e7907c0ec2751cc83594ca11fb9f340da1327eb2e",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129275,
+      "signature": "sha256:f5c583a2b0ce2e341e68a69c252d06566c25691d5bbcfd308a7526ef33438500",
+      "derived_metadata": {
+        "summary": "Vercel react-view-transitions skill packaged for pray — Animate between UI states using the browser's native `document.startViewTransition`. Declare *what* with `<ViewTransitio",
+        "topics": [
+          "view",
+          "react",
+          "transitions",
+          "skill",
+          "software"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              37,
+              32,
+              40,
+              29,
+              39,
+              30,
+              34,
+              34,
+              17,
+              26,
+              27,
+              42,
+              38,
+              32,
+              36,
+              19
+            ]
+          }
+        ],
+        "file_count": 12,
+        "character_count": 123436,
+        "token_count": 512
+      }
     }
   ]
 }

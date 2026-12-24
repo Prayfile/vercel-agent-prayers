@@ -5,3 +5,5 @@ Vercel composition-patterns skill: Composition patterns for building flexible, m
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

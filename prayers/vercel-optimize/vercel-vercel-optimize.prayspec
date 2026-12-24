@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "vercel/vercel-optimize"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.summary = "Vercel vercel-optimize skill packaged for pray"
   spec.description = "Run an observability-first Vercel optimization audit. Do not inspect source files until `signals.json` exists and a deterministic gate points to a route, file, or project setting."
   spec.authors = ["Vercel", "Prayfile"]
@@ -10,6 +10,7 @@ Package::Specification.new do |spec|
   spec.source_code_uri = "https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-optimize"
   spec.prayfile_version = ">= 1.27"
   spec.files = [
+    "LICENSE",
     "README.md",
     "exports/guidance.md",
     "skills/vercel-optimize/CONTRIBUTING.md",

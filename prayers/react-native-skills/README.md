@@ -5,3 +5,5 @@ Vercel react-native-skills skill: Comprehensive best practices for React Native 
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

@@ -5,3 +5,5 @@ Vercel writing-guidelines skill: Review files for compliance with Writing Guidel
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

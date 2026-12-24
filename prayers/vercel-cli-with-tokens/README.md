@@ -5,3 +5,5 @@ Vercel vercel-cli-with-tokens skill: Deploy and manage projects on Vercel using 
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

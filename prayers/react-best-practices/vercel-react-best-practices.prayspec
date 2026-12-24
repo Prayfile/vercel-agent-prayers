@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "vercel/react-best-practices"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.summary = "Vercel react-best-practices skill packaged for pray"
   spec.description = "Comprehensive performance optimization guide for React and Next.js applications, maintained by Vercel. Contains 70 rules across 8 categories, prioritized by impact to guide automated refactoring and code generation."
   spec.authors = ["Vercel", "Prayfile"]
@@ -10,6 +10,7 @@ Package::Specification.new do |spec|
   spec.source_code_uri = "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices"
   spec.prayfile_version = ">= 1.27"
   spec.files = [
+    "LICENSE",
     "README.md",
     "exports/guidance.md",
     "skills/react-best-practices/README.md",

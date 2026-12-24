@@ -66,6 +66,72 @@
         "character_count": 826702,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/vercel/vercel-optimize/0.1.1/vercel-vercel-optimize-0.1.1.praypkg",
+      "artifact_hash": "sha256:19cf76f5a31b553fdb54d03b70ca509edc126730628acc31382f85f5990f5532",
+      "tree_hash": "sha256:8a442a2f99209d72621c9a15e77b4927cf5beb6b2e90913c290c3cbb92dc8424",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129275,
+      "signature": "sha256:1b0e37cb04d843260fbf5d379fe980b9af8f75df1d5ec670210a8bddeecf40e7",
+      "derived_metadata": {
+        "summary": "Vercel vercel-optimize skill packaged for pray — Run an observability-first Vercel optimization audit. Do not inspect source files until `signals.json` exists and a dete",
+        "topics": [
+          "vercel",
+          "optimize",
+          "test",
+          "skills",
+          "node"
+        ],
+        "categories": [
+          "automation",
+          "documentation",
+          "security",
+          "testing"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "improves validation",
+          "surfaces trust-sensitive behavior",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              36,
+              35,
+              47,
+              14,
+              58,
+              26,
+              33,
+              25,
+              19,
+              24,
+              15,
+              22,
+              36,
+              63,
+              25,
+              34
+            ]
+          }
+        ],
+        "file_count": 159,
+        "character_count": 827966,
+        "token_count": 512
+      }
     }
   ]
 }

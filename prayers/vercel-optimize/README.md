@@ -5,3 +5,5 @@ Vercel vercel-optimize skill: Run an observability-first Vercel optimization aud
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

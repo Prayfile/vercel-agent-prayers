@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "vercel/deploy-to-vercel"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.summary = "Vercel deploy-to-vercel skill packaged for pray"
   spec.description = "Deploy any project to Vercel. **Always deploy as preview** (not production) unless the user explicitly asks for production."
   spec.authors = ["Vercel", "Prayfile"]
@@ -10,6 +10,7 @@ Package::Specification.new do |spec|
   spec.source_code_uri = "https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel"
   spec.prayfile_version = ">= 1.27"
   spec.files = [
+    "LICENSE",
     "README.md",
     "exports/guidance.md",
     "skills/deploy-to-vercel/SKILL.md"

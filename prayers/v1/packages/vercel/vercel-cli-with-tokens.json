@@ -60,6 +60,66 @@
         "character_count": 11030,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/vercel/vercel-cli-with-tokens/0.1.1/vercel-vercel-cli-with-tokens-0.1.1.praypkg",
+      "artifact_hash": "sha256:c2418def4447d8663a354e91847000000282e4db12c263c144e7ff39da3a8280",
+      "tree_hash": "sha256:02da24715f2c2c29be187cc0ababc44e612e8ee9ee4bd58a44aa4f98add36d73",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129275,
+      "signature": "sha256:2f18446d0dd185a0b1adbb49141fd0428f5ebed57222736c5d5c9498287f2d7e",
+      "derived_metadata": {
+        "summary": "Vercel vercel-cli-with-tokens skill packaged for pray — Deploy and manage projects on Vercel using the CLI with token-based authentication, without relying on `vercel login`.",
+        "topics": [
+          "vercel",
+          "token",
+          "project",
+          "bash",
+          "deploy"
+        ],
+        "categories": [
+          "security"
+        ],
+        "possible_effects": [
+          "surfaces trust-sensitive behavior"
+        ],
+        "possible_side_effects": [
+          "may affect downstream package distribution"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              22,
+              18,
+              32,
+              15,
+              46,
+              45,
+              18,
+              42,
+              17,
+              19,
+              34,
+              18,
+              55,
+              95,
+              22,
+              14
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 12294,
+        "token_count": 512
+      }
     }
   ]
 }

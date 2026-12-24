@@ -5,3 +5,5 @@ Vercel deploy-to-vercel skill: Deploy any project to Vercel. **Always deploy as 
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.
